@@ -27,7 +27,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
 
       # lockfile-only: no install. `|| true` is load-bearing — npm audit
       # exits 1 when vulns exist, which is the normal case being reported.
