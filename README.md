@@ -72,7 +72,7 @@
 - [x] Motion effects respect `prefers-reduced-motion`
 - [x] Canvas-based rendering using the HTML5 Canvas API
 - [x] Built with Vite for fast development and HMR
-- [x] ESLint with Standard style
+- [x] Unit tests with Vitest
 
 ## Tech Stack
 
@@ -85,7 +85,7 @@
 
 ### Prerequisites
 
-- Node.js 16+
+- Node.js 24
 - npm, yarn, pnpm, or bun
 
 ### Installation
